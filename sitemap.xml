@@ -1,11 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://chowringheearts.com/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/horn/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/bone-inlay/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/mother-of-pearl/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/seashell/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/resin/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/trade/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://chowringheearts.com/about/</loc><lastmod>2026-11-16</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://chowringheearts.com/</loc><lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/horn-bowls-trio-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/bone-inlay-tray-stars-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/mop-flower-dish-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://chowringheearts.com/horn/</loc><lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/horn-bowl-brass-stripes-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/horn-tray-brass-swirl-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/horn-bowl-dots-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://chowringheearts.com/bone-inlay/</loc><lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/bone-inlay-tray-stars-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://chowringheearts.com/mother-of-pearl/</loc><lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/mop-spoon-diag-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://chowringheearts.com/assets/img/mop-flower-dish-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://chowringheearts.com/seashell/</loc><lastmod>2026-12-07</lastmod>
+  </url>
+  <url><loc>https://chowringheearts.com/resin/</loc><lastmod>2026-12-07</lastmod>
+  </url>
+  <url><loc>https://chowringheearts.com/trade/</loc><lastmod>2026-12-07</lastmod>
+  </url>
+  <url><loc>https://chowringheearts.com/about/</loc><lastmod>2026-12-07</lastmod>
+  </url>
+  <url><loc>https://chowringheearts.com/mother-of-pearl-caviar-spoons/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://chowringheearts.com/buffalo-horn-bowls/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://chowringheearts.com/bone-inlay-trays/</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
